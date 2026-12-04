@@ -5,4 +5,4 @@ compatibility_date = "2026-06-01"
 [[d1_databases]]
 binding = "DB"
 database_name = "hava-control-db"
-database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
+database_id = "da1f18e3-576a-4943-8c15-b7584a20be06"
