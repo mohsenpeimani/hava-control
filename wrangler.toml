@@ -1,0 +1,8 @@
+name = "hava-control"
+main = "worker.js"
+compatibility_date = "2026-06-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hava-control-db"
+database_id = "REPLACE_WITH_YOUR_DATABASE_ID"
